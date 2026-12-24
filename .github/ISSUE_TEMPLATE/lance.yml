@@ -1,0 +1,25 @@
+name: Contar um lance
+description: Uma combinação, um problema ou uma ideia para o Maxnuca.
+title: "[Mesa] "
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Versão do Maxnuca e sistema
+      placeholder: 0.24.10 no Linux
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Que jogada você tentou?
+      description: Vale dizer em qual treino foi, que bolas estavam no pano e como mirou.
+  - type: textarea
+    id: resultado
+    attributes:
+      label: O que aconteceu?
+      description: Se quiser, conte o que esperava que acontecesse ou mande uma captura só do jogo.
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: O que deixaria a próxima tacada melhor?
