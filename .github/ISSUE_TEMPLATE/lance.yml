@@ -6,7 +6,7 @@ body:
     id: relato
     attributes:
       label: Como foi jogar?
-      description: Vale um lance incrível, uma dúvida ou um problema ao abrir. Os convidados podem ler o relato. Se mandar um print, mostre só o jogo.
+      description: Vale um lance incrível, uma dúvida ou um problema ao abrir. O relato é público. Se mandar um print, mostre só o jogo.
       placeholder: O que te deu vontade de jogar outra ou de parar?
     validations:
       required: true
