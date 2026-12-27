@@ -1,25 +1,20 @@
-name: Contar um lance
-description: Uma combinação, um problema ou uma ideia para o Maxnuca.
-title: "[Mesa] "
+name: Contar como foi a partida
+description: Uma frase sobre a beta do Maxnuca já ajuda.
+title: "[0.34.1] Minha partida"
 body:
-  - type: input
-    id: build
-    attributes:
-      label: Versão do Maxnuca e sistema
-      placeholder: 0.24.10 no Linux
   - type: textarea
-    id: contexto
+    id: relato
     attributes:
-      label: Que jogada você tentou?
-      description: Vale dizer em qual treino foi, que bolas estavam no pano e como mirou.
-  - type: textarea
-    id: resultado
-    attributes:
-      label: O que aconteceu?
-      description: Se quiser, conte o que esperava que acontecesse ou mande uma captura só do jogo.
+      label: Como foi jogar?
+      description: Vale um lance incrível, uma dúvida ou um problema ao abrir. Os convidados podem ler o relato. Se mandar um print, mostre só o jogo.
+      placeholder: O que te deu vontade de jogar outra ou de parar?
     validations:
       required: true
-  - type: textarea
-    id: ideia
+  - type: dropdown
+    id: sistema
     attributes:
-      label: O que deixaria a próxima tacada melhor?
+      label: Onde você jogou?
+      options:
+        - Windows
+        - Linux
+        - Outro
